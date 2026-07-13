@@ -1,5 +1,7 @@
 # Lemma 3.1 — a Lean 4 formalization
 
+[![CI](https://github.com/HHagino/lemma31-galois-norm/actions/workflows/lean_action_ci.yml/badge.svg)](https://github.com/HHagino/lemma31-galois-norm/actions/workflows/lean_action_ci.yml)
+
 A machine-checked (Lean 4 + Mathlib) formalization of the **algebraic core of Lemma 3.1**
 of the paper
 
